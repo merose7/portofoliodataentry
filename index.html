@@ -3,498 +3,240 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio of Khofifah Dharmasari, Data Entry Operator based in South Jakarta, with experience in data entry, data verification, recordkeeping, and administrative support.">
+    <meta name="description" content="Data entry portfolio of Khofifah Dharmasari: document transcription, contact data entry, and online research projects with accurate, verified results.">
     <title>Khofifah Dharmasari | Data Entry Portfolio</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            min-height: 100vh;
-            padding: 20px;
-        }
-
-        .container {
-            max-width: 1000px;
-            margin: 0 auto;
-            background: white;
-            border-radius: 15px;
-            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
-            overflow: hidden;
-        }
-
-        .header {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 50px 40px;
-            text-align: center;
-        }
-
-        .header h1 {
-            font-size: 2.5em;
-            margin-bottom: 10px;
-        }
-
-        .header .role {
-            font-size: 1.15em;
-            font-weight: 600;
-            letter-spacing: 0.5px;
-            opacity: 0.95;
-        }
-
-        .header .location {
-            margin-top: 6px;
-            opacity: 0.85;
-        }
-
-        .contact-info {
-            display: flex;
-            justify-content: center;
-            gap: 30px;
-            margin-top: 20px;
-            flex-wrap: wrap;
-        }
-
-        .contact-info a {
-            color: white;
-            text-decoration: none;
-            opacity: 0.9;
-            transition: opacity 0.3s;
-        }
-
-        .contact-info a:hover,
-        .contact-info a:focus {
-            opacity: 1;
-            text-decoration: underline;
-        }
-
-        .content {
-            padding: 40px;
-        }
-
-        .section {
-            margin-bottom: 40px;
-        }
-
-        .section:last-child {
-            margin-bottom: 0;
-        }
-
-        .section h2 {
-            color: #667eea;
-            font-size: 1.8em;
-            margin-bottom: 20px;
-            padding-bottom: 10px;
-            border-bottom: 3px solid #667eea;
-        }
-
-        .profile-summary {
-            background: #f8f9ff;
-            padding: 20px;
-            border-radius: 10px;
-            border-left: 4px solid #667eea;
-        }
-
-        .skills-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 20px;
-        }
-
-        .skill-card {
-            background: #f8f9ff;
-            padding: 20px;
-            border-radius: 10px;
-            transition: transform 0.3s, box-shadow 0.3s;
-        }
-
-        .skill-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
-        }
-
-        .skill-card h3 {
-            color: #667eea;
-            margin-bottom: 10px;
-        }
-
-        .skill-card ul {
-            list-style: none;
-        }
-
-        .skill-card li {
-            padding: 5px 0;
-            padding-left: 20px;
-            position: relative;
-        }
-
-        .skill-card li:before {
-            content: "✓";
-            position: absolute;
-            left: 0;
-            color: #667eea;
-            font-weight: bold;
-        }
-
-        .experience-item {
-            background: #f8f9ff;
-            padding: 20px;
-            border-radius: 10px;
-            margin-bottom: 20px;
-            border-left: 4px solid #764ba2;
-        }
-
-        .experience-item h3 {
-            color: #764ba2;
-            margin-bottom: 4px;
-        }
-
-        .experience-item .company {
-            font-weight: 600;
-            color: #444;
-        }
-
-        .experience-item .date {
-            color: #666;
-            font-style: italic;
-            margin-bottom: 10px;
-        }
-
-        .experience-item ul,
-        .sample-work ul {
-            padding-left: 20px;
-        }
-
-        .experience-item li {
-            margin-bottom: 4px;
-        }
-
-        .stats {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-            gap: 20px;
-        }
-
-        .stat-box {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 30px;
-            border-radius: 10px;
-            text-align: center;
-        }
-
-        .stat-box .number {
-            font-size: 2.5em;
-            font-weight: bold;
-            margin-bottom: 10px;
-        }
-
-        .stat-box .label {
-            opacity: 0.9;
-        }
-
-        .sample-work {
-            background: #f8f9ff;
-            padding: 20px;
-            border-radius: 10px;
-            margin-bottom: 20px;
-        }
-
-        .sample-work h3 {
-            color: #667eea;
-            margin-bottom: 15px;
-        }
-
-        .sample-description {
-            color: #666;
-            margin-bottom: 10px;
-        }
-
-        .sample-image {
-            max-width: 100%;
-            height: auto;
-            display: block;
-            margin: 10px auto;
-            border-radius: 8px;
-            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-        }
-
-        .education-item {
-            background: #f8f9ff;
-            padding: 20px;
-            border-radius: 10px;
-            border-left: 4px solid #667eea;
-        }
-
-        .education-item h3 {
-            color: #764ba2;
-            margin-bottom: 4px;
-        }
-
-        .education-item .meta {
-            color: #666;
-        }
-
-        .certificate-list {
-            list-style: none;
-        }
-
-        .certificate-list li {
-            background: #f8f9ff;
-            padding: 15px 20px;
-            margin-bottom: 10px;
-            border-radius: 10px;
-            border-left: 4px solid #667eea;
-        }
-
-        .certificate-list .issuer {
-            color: #666;
-        }
-
-        @media (max-width: 768px) {
-            body {
-                padding: 10px;
-            }
-
-            .header {
-                padding: 40px 20px;
-            }
-
-            .header h1 {
-                font-size: 2em;
-            }
-
-            .contact-info {
-                flex-direction: column;
-                gap: 10px;
-            }
-
-            .content {
-                padding: 20px;
-            }
-        }
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <div class="container">
-        <header class="header">
-            <h1>Khofifah Dharmasari</h1>
-            <p class="role">Data Entry Operator | Data Verification | Administrative Support</p>
-            <p class="location">South Jakarta, Indonesia</p>
-            <div class="contact-info">
-                <a href="mailto:khofifahdharmasari7@gmail.com">📧 khofifahdharmasari7@gmail.com</a>
-                <a href="https://wa.me/6281217459220?text=Hello%20Khofifah%2C%20I%20would%20like%20to%20discuss%20a%20data%20entry%20opportunity%20with%20you." target="_blank" rel="noopener noreferrer">📱 +62 812-1745-9220</a>
-                <a href="https://www.linkedin.com/in/khofifahdharmasari/" target="_blank" rel="noopener noreferrer">💼 LinkedIn</a>
-            </div>
-        </header>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-        <main class="content">
-            <section class="section">
-                <h2>About Me</h2>
-                <div class="profile-summary">
-                    <p>Detail-oriented Information Technology graduate with experience in data entry, data verification, recordkeeping, document management, and report preparation. Skilled in entering and validating records using Microsoft Excel and Google Sheets, organizing digital files, and checking information for completeness and consistency. Also experienced in manual system testing and quality checks, with a focus on accuracy, organization, and meeting deadlines.</p>
+    <header class="site-header">
+        <nav class="container nav" aria-label="Main">
+            <a class="brand" href="index.html"><span class="brand-mark">KD</span> Khofifah Dharmasari</a>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Open menu"><span></span></button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" aria-current="page">Projects</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="contact.html" class="nav-cta">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <!-- Hero -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-grid">
+                    <div>
+                        <span class="eyebrow">Data Entry Portfolio</span>
+                        <h1>Accurate data, <em>organized records</em>, on-time delivery.</h1>
+                        <p class="hero-lead">Hi, I'm Khofifah — a Data Entry Operator based in South Jakarta. I turn documents, PDFs, and raw information into clean, verified records that are ready to use.</p>
+                        <div class="hero-actions">
+                            <a href="#projects" class="btn btn-primary">View my projects</a>
+                            <a href="contact.html" class="btn btn-ghost">Get in touch</a>
+                        </div>
+                    </div>
+
+                    <div class="sheet" aria-hidden="true">
+                        <div class="sheet-bar"><i></i><i></i><i></i><b>records_verification.xlsx</b></div>
+                        <table>
+                            <thead>
+                                <tr><th>ID</th><th>Field</th><th>Status</th></tr>
+                            </thead>
+                            <tbody>
+                                <tr><td>REC-0201</td><td>Contact name</td><td><span class="pill">Verified</span></td></tr>
+                                <tr><td>REC-0202</td><td>Company address</td><td><span class="pill">Verified</span></td></tr>
+                                <tr><td>REC-0203</td><td>Phone number</td><td><span class="pill pill-warn">Checking</span></td></tr>
+                                <tr><td>REC-0204</td><td>Email &amp; website</td><td><span class="pill">Verified</span></td></tr>
+                                <tr><td>REC-0205</td><td>Document scan</td><td><span class="pill">Verified</span></td></tr>
+                            </tbody>
+                        </table>
+                        <div class="sheet-foot"><span>Entered → Checked → Verified</span><span>✓</span></div>
+                    </div>
                 </div>
-            </section>
 
-            <section class="section">
-                <h2>Work Highlights</h2>
                 <div class="stats">
-                    <div class="stat-box">
-                        <div class="number">200+</div>
-                        <div class="label">Records entered &amp; verified</div>
-                    </div>
-                    <div class="stat-box">
-                        <div class="number">50+</div>
-                        <div class="label">Digital files &amp; documents organized</div>
-                    </div>
-                    <div class="stat-box">
-                        <div class="number">10+</div>
-                        <div class="label">Data summaries &amp; reports prepared</div>
-                    </div>
+                    <div class="stat"><strong>200+</strong><span>Records entered &amp; verified</span></div>
+                    <div class="stat"><strong>50+</strong><span>Digital files organized</span></div>
+                    <div class="stat"><strong>10+</strong><span>Data summaries &amp; reports</span></div>
+                    <div class="stat"><strong>3</strong><span>Sample projects below</span></div>
                 </div>
-            </section>
+            </div>
+        </section>
 
-            <section class="section">
-                <h2>Key Skills</h2>
-                <div class="skills-grid">
-                    <div class="skill-card">
+        <!-- Services -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">What I do</span>
+                    <h2>Data work, done carefully</h2>
+                    <p>From typing up scanned documents to checking every row of a spreadsheet, these are the tasks I help with.</p>
+                </div>
+                <div class="card-grid">
+                    <article class="card">
+                        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></svg></div>
                         <h3>Data Entry &amp; Processing</h3>
-                        <ul>
-                            <li>Data Entry &amp; Data Processing</li>
-                            <li>Data Verification &amp; Validation</li>
-                            <li>Data Accuracy &amp; Quality Checks</li>
-                            <li>Report Preparation</li>
-                        </ul>
-                    </div>
-
-                    <div class="skill-card">
-                        <h3>Records &amp; Administration</h3>
-                        <ul>
-                            <li>Recordkeeping &amp; Digital Filing</li>
-                            <li>Document Management</li>
-                            <li>Administrative Support</li>
-                        </ul>
-                    </div>
-
-                    <div class="skill-card">
-                        <h3>Tools</h3>
-                        <ul>
-                            <li>Microsoft Excel</li>
-                            <li>Google Sheets</li>
-                            <li>Microsoft Word</li>
-                        </ul>
-                    </div>
+                        <p>Entering records into Excel and Google Sheets with consistent formatting and clear column structure.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg></div>
+                        <h3>Data Verification</h3>
+                        <p>Checking information for completeness, consistency, and accuracy before it is used or submitted.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h6"/></svg></div>
+                        <h3>Document Transcription</h3>
+                        <p>Converting scanned images and PDFs into editable Word documents that keep the original layout.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div>
+                        <h3>Online Research</h3>
+                        <p>Collecting business details from trusted online sources and compiling them into a structured list.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
+                        <h3>Recordkeeping &amp; Filing</h3>
+                        <p>Organizing digital files and supporting documents so records are easy to find and retrieve.</p>
+                    </article>
+                    <article class="card">
+                        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
+                        <h3>Report Preparation</h3>
+                        <p>Preparing data summaries and reports for administrative and reporting needs.</p>
+                    </article>
                 </div>
-            </section>
+            </div>
+        </section>
 
-            <section class="section">
-                <h2>Work Experience</h2>
-
-                <div class="experience-item">
-                    <h3>Technical Writer &amp; QA/QC Engineer | IT Documentation Coordinator</h3>
-                    <div class="company">PT Maxxima Innovative Engineering, Jakarta, Indonesia</div>
-                    <div class="date">Feb 2026 – Present</div>
-                    <ul>
-                        <li>Maintained and organized 50+ project documents and digital records for efficient retrieval.</li>
-                        <li>Reviewed project information and deliverables for completeness, consistency, and accuracy before submission.</li>
-                        <li>Documented test results, defects, and revisions while coordinating findings with 5+ team members.</li>
-                        <li>Prepared reports and supporting documents using Microsoft Word and Excel across 5+ project deliverables.</li>
-                    </ul>
+        <!-- Projects -->
+        <section class="section" id="projects">
+            <div class="container">
+                <div class="section-head">
+                    <span class="eyebrow">Selected work</span>
+                    <h2>Data entry projects</h2>
+                    <p>Sample projects showing how I handle transcription, spreadsheet entry, and online data collection. Click an image to view it larger.</p>
                 </div>
 
-                <div class="experience-item">
-                    <h3>Data Entry Specialist (Freelance)</h3>
-                    <div class="company">PT Global Certification</div>
-                    <div class="date">2025</div>
-                    <ul>
-                        <li>Entered and verified 200+ records using Microsoft Excel and Google Sheets to maintain data accuracy.</li>
-                        <li>Organized 50+ digital files and supporting documents to improve record retrieval.</li>
-                        <li>Prepared 10+ data summaries and reports for administrative and reporting activities.</li>
-                    </ul>
+                <div class="projects">
+                    <article class="project">
+                        <button class="project-media" type="button" aria-label="Enlarge screenshot: Document Transcription & Formatting">
+                            <img src="image/P1.png" alt="Document transcription and formatting project screenshot" loading="lazy">
+                            <span class="zoom-hint">Click to enlarge</span>
+                        </button>
+                        <div class="project-body">
+                            <div>
+                                <div class="project-num">PROJECT 01</div>
+                                <h3>Document Transcription &amp; Formatting (PDF/Image to Word)</h3>
+                                <p class="project-desc">Converted scanned images and PDF files into fully editable Microsoft Word documents. Ensured accurate text transcription while preserving original formatting, layout, and footer information. Applied consistent font styling using Arial, size 11, according to client instructions.</p>
+                                <ul class="tags">
+                                    <li>Microsoft Word</li>
+                                    <li>PDF / Image</li>
+                                    <li>Transcription</li>
+                                    <li>Formatting</li>
+                                </ul>
+                            </div>
+                            <div class="result">
+                                <h4>Result</h4>
+                                <ul class="check-list">
+                                    <li>100% editable Word documents with accurate formatting</li>
+                                    <li>Original layout, spacing, and footer details fully preserved</li>
+                                    <li>High accuracy data transcription suitable for professional use</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project">
+                        <button class="project-media" type="button" aria-label="Enlarge screenshot: Contact Data Entry & Spreadsheet Management">
+                            <img src="image/P2.png" alt="Contact data entry spreadsheet project screenshot" loading="lazy">
+                            <span class="zoom-hint">Click to enlarge</span>
+                        </button>
+                        <div class="project-body">
+                            <div>
+                                <div class="project-num">PROJECT 02</div>
+                                <h3>Contact Data Entry &amp; Spreadsheet Management</h3>
+                                <p class="project-desc">Entered structured contact information from a source document into a spreadsheet (Excel/CSV/XLSX format). Data included names, job titles, company details, addresses, phone numbers, emails, and websites. Ensured consistency, completeness, and proper column formatting.</p>
+                                <ul class="tags">
+                                    <li>Microsoft Excel</li>
+                                    <li>CSV / XLSX</li>
+                                    <li>Contact Data</li>
+                                    <li>Data Validation</li>
+                                </ul>
+                            </div>
+                            <div class="result">
+                                <h4>Result</h4>
+                                <ul class="check-list">
+                                    <li>Clean and well-structured spreadsheet with standardized data fields</li>
+                                    <li>Accurate contact records ready for CRM or business use</li>
+                                    <li>Reduced manual cleanup by delivering organized and validated data</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project">
+                        <button class="project-media" type="button" aria-label="Enlarge screenshot: Online Research & Business Data Collection">
+                            <img src="image/P3.png" alt="Restaurant business data collection project screenshot" loading="lazy">
+                            <span class="zoom-hint">Click to enlarge</span>
+                        </button>
+                        <div class="project-body">
+                            <div>
+                                <div class="project-num">PROJECT 03</div>
+                                <h3>Online Research &amp; Business Data Collection (Restaurants – NYC)</h3>
+                                <p class="project-desc">Researched and compiled a list of 20 restaurants suitable for business meetings in New York City using TripAdvisor. Collected key business details including website, address, phone number, email, and total number of reviews. Organized all information into an Excel or Google Spreadsheet.</p>
+                                <ul class="tags">
+                                    <li>Online Research</li>
+                                    <li>Google Sheets</li>
+                                    <li>Business Data</li>
+                                    <li>TripAdvisor</li>
+                                </ul>
+                            </div>
+                            <div class="result">
+                                <h4>Result</h4>
+                                <ul class="check-list">
+                                    <li>Completed dataset of 20 verified restaurants with complete business details</li>
+                                    <li>Structured spreadsheet ready for outreach, comparison, or analysis</li>
+                                    <li>Accurate and up-to-date information sourced from a trusted platform</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
                 </div>
+            </div>
+        </section>
 
-                <div class="experience-item">
-                    <h3>Data Entry &amp; Records Support (Project-Based, Freelance)</h3>
-                    <div class="company">Riset Prima Asia</div>
-                    <div class="date">2025</div>
-                    <ul>
-                        <li>Processed and validated 200+ data entries to maintain complete and consistent records.</li>
-                        <li>Organized 50+ digital files and administrative records using structured filing methods.</li>
-                        <li>Performed data checks and document organization to support administrative tasks.</li>
-                    </ul>
+        <!-- CTA -->
+        <section class="container">
+            <div class="cta-band">
+                <div>
+                    <h2>Have data that needs entering or checking?</h2>
+                    <p>Tell me about your data entry, transcription, or research task and I'll get back to you.</p>
                 </div>
+                <a href="contact.html" class="btn btn-primary">Contact me</a>
+            </div>
+        </section>
+    </main>
 
-                <div class="experience-item">
-                    <h3>Teaching Assistant – Software Engineering &amp; IT Service Management</h3>
-                    <div class="company">Telkom University, Indonesia</div>
-                    <div class="date">2024 – 2025</div>
-                    <ul>
-                        <li>Prepared and organized academic documents, learning materials, and schedules for two classes.</li>
-                        <li>Maintained classroom documentation and coordinated information between students and staff for 10+ sessions.</li>
-                    </ul>
-                </div>
-            </section>
+    <footer class="site-footer">
+        <div class="container footer-row">
+            <p>© <span data-year>2026</span> Khofifah Dharmasari · Data Entry Operator</p>
+            <ul class="footer-links">
+                <li><a href="index.html">Projects</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </footer>
 
-            <section class="section">
-                <h2>Projects</h2>
-
-                <div class="sample-work">
-                    <h3>Project Title: Document Transcription & Formatting (PDF/Image to Word)</h3>
-                    <div class="sample-content">
-                    <img src="image/P1.png" alt="Document transcription and formatting project screenshot" class="sample-image">
-                    <p class="sample-description">Converted scanned images and PDF files into fully editable Microsoft Word documents. Ensured accurate text transcription while preserving original formatting, layout, and footer information. Applied consistent font styling using Arial, size 11, according to client instructions.</p>
-                    <p><strong>Result:</strong></p>
-                    <ul>
-                        <li>
-                            100% editable Word documents with accurate formatting
-                        </li>
-                        <li>
-                            Original layout, spacing, and footer details fully preserved
-                        </li>
-                        <li>
-                            High accuracy data transcription suitable for professional use
-                        </li>
-                    </ul>
-                    </div>
-                </div>
-
-                <div class="sample-work">
-                    <h3>Project Title: Contact Data Entry & Spreadsheet Management</h3>
-                    <div class="sample-content">
-                    <img src="image/P2.png" alt="Contact data entry spreadsheet project screenshot" class="sample-image">
-                    <p class="sample-description">Entered structured contact information from a source document into a spreadsheet (Excel/CSV/XLSX format). Data included names, job titles, company details, addresses, phone numbers, emails, and websites. Ensured consistency, completeness, and proper column formatting.</p>
-                    <p><strong>Result:</strong></p>
-                    <ul>
-                        <li>
-                            Clean and well-structured spreadsheet with standardized data fields
-                        </li>
-                        <li>
-                            Accurate contact records ready for CRM or business use
-                        </li>
-                        <li>
-                            Reduced manual cleanup by delivering organized and validated data
-                        </li>
-                    </ul>
-                    </div>
-                </div>
-
-                <div class="sample-work">
-                    <h3>Project Title: Online Research & Business Data Collection (Restaurants – NYC)</h3>
-                    <div class="sample-content">
-                    <img src="image/P3.png" alt="Restaurant business data collection project screenshot" class="sample-image">
-                    <p class="sample-description">Researched and compiled a list of 20 restaurants suitable for business meetings in New York City using TripAdvisor. Collected key business details including website, address, phone number, email, and total number of reviews. Organized all information into an Excel or Google Spreadsheet.</p>
-                    <p><strong>Result:</strong></p>
-                    <ul>
-                        <li>
-                            Completed dataset of 20 verified restaurants with complete business details</li>
-                        <li>
-                            Structured spreadsheet ready for outreach, comparison, or analysis</li>
-                        <li>
-                            Accurate and up-to-date information sourced from a trusted platform</li>
-                    </ul>
-                    </div>
-                </div>
-            </section>
-
-            <section class="section">
-                <h2>Education</h2>
-                <div class="education-item">
-                    <h3>Bachelor of Information Technology</h3>
-                    <div class="meta">Telkom University, Indonesia &nbsp;|&nbsp; August 2025 &nbsp;|&nbsp; GPA: 3.64/4.00</div>
-                </div>
-            </section>
-
-            <section class="section">
-                <h2>Certifications &amp; Additional Credentials</h2>
-                <ul class="certificate-list">
-                    <li>Google IT Support Certificate <span class="issuer">— Google</span></li>
-                    <li>Full-Stack Development <span class="issuer">— Independent Study Program, Gamelab Indonesia</span></li>
-                    <li>Soft Skills Certificate <span class="issuer">— Telkom University</span></li>
-                    <li>English Proficiency Test (EPrT) <span class="issuer">— Telkom University</span></li>
-                </ul>
-            </section>
-
-            <section class="section">
-                <h2>Languages</h2>
-                <div class="skills-grid">
-                    <div class="skill-card">
-                        <h3>Bahasa Indonesia</h3>
-                        <p>Native</p>
-                    </div>
-                    <div class="skill-card">
-                        <h3>English</h3>
-                        <p>Professional Working Proficiency</p>
-                    </div>
-                </div>
-            </section>
-        </main>
+    <div class="lightbox" role="dialog" aria-modal="true" aria-label="Project screenshot">
+        <button class="lightbox-close" type="button" aria-label="Close">×</button>
+        <img src="" alt="">
     </div>
+
+    <script src="js/main.js"></script>
 </body>
 </html>
