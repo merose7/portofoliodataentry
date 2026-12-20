@@ -1,16 +1,17 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portofolio Data Entry</title>
+    <meta name="description" content="Portfolio of Khofifah Dharmasari, Data Entry Operator based in South Jakarta, with experience in data entry, data verification, recordkeeping, and administrative support.">
+    <title>Khofifah Dharmasari | Data Entry Portfolio</title>
     <style>
         * {
             margin: 0;
             padding: 0;
             box-sizing: border-box;
         }
-        
+
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             line-height: 1.6;
@@ -19,7 +20,7 @@
             min-height: 100vh;
             padding: 20px;
         }
-        
+
         .container {
             max-width: 1000px;
             margin: 0 auto;
@@ -28,24 +29,31 @@
             box-shadow: 0 20px 60px rgba(0,0,0,0.3);
             overflow: hidden;
         }
-        
+
         .header {
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             color: white;
             padding: 50px 40px;
             text-align: center;
         }
-        
+
         .header h1 {
             font-size: 2.5em;
             margin-bottom: 10px;
         }
-        
-        .header p {
-            font-size: 1.2em;
-            opacity: 0.9;
+
+        .header .role {
+            font-size: 1.15em;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+            opacity: 0.95;
         }
-        
+
+        .header .location {
+            margin-top: 6px;
+            opacity: 0.85;
+        }
+
         .contact-info {
             display: flex;
             justify-content: center;
@@ -53,26 +61,32 @@
             margin-top: 20px;
             flex-wrap: wrap;
         }
-        
+
         .contact-info a {
             color: white;
             text-decoration: none;
             opacity: 0.9;
             transition: opacity 0.3s;
         }
-        
-        .contact-info a:hover {
+
+        .contact-info a:hover,
+        .contact-info a:focus {
             opacity: 1;
+            text-decoration: underline;
         }
-        
+
         .content {
             padding: 40px;
         }
-        
+
         .section {
             margin-bottom: 40px;
         }
-        
+
+        .section:last-child {
+            margin-bottom: 0;
+        }
+
         .section h2 {
             color: #667eea;
             font-size: 1.8em;
@@ -80,47 +94,47 @@
             padding-bottom: 10px;
             border-bottom: 3px solid #667eea;
         }
-        
+
         .profile-summary {
             background: #f8f9ff;
             padding: 20px;
             border-radius: 10px;
             border-left: 4px solid #667eea;
         }
-        
+
         .skills-grid {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
             gap: 20px;
         }
-        
+
         .skill-card {
             background: #f8f9ff;
             padding: 20px;
             border-radius: 10px;
-            transition: transform 0.3s;
+            transition: transform 0.3s, box-shadow 0.3s;
         }
-        
+
         .skill-card:hover {
             transform: translateY(-5px);
             box-shadow: 0 5px 15px rgba(102, 126, 234, 0.3);
         }
-        
+
         .skill-card h3 {
             color: #667eea;
             margin-bottom: 10px;
         }
-        
+
         .skill-card ul {
             list-style: none;
         }
-        
+
         .skill-card li {
             padding: 5px 0;
             padding-left: 20px;
             position: relative;
         }
-        
+
         .skill-card li:before {
             content: "✓";
             position: absolute;
@@ -128,7 +142,7 @@
             color: #667eea;
             font-weight: bold;
         }
-        
+
         .experience-item {
             background: #f8f9ff;
             padding: 20px;
@@ -136,25 +150,38 @@
             margin-bottom: 20px;
             border-left: 4px solid #764ba2;
         }
-        
+
         .experience-item h3 {
             color: #764ba2;
-            margin-bottom: 10px;
+            margin-bottom: 4px;
         }
-        
+
+        .experience-item .company {
+            font-weight: 600;
+            color: #444;
+        }
+
         .experience-item .date {
             color: #666;
             font-style: italic;
             margin-bottom: 10px;
         }
-        
+
+        .experience-item ul,
+        .sample-work ul {
+            padding-left: 20px;
+        }
+
+        .experience-item li {
+            margin-bottom: 4px;
+        }
+
         .stats {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
             gap: 20px;
-            margin-top: 20px;
         }
-        
+
         .stat-box {
             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
             color: white;
@@ -162,29 +189,29 @@
             border-radius: 10px;
             text-align: center;
         }
-        
+
         .stat-box .number {
             font-size: 2.5em;
             font-weight: bold;
             margin-bottom: 10px;
         }
-        
+
         .stat-box .label {
             opacity: 0.9;
         }
-        
+
         .sample-work {
             background: #f8f9ff;
             padding: 20px;
             border-radius: 10px;
             margin-bottom: 20px;
         }
-        
+
         .sample-work h3 {
             color: #667eea;
             margin-bottom: 15px;
         }
-        
+
         .sample-description {
             color: #666;
             margin-bottom: 10px;
@@ -199,10 +226,26 @@
             box-shadow: 0 4px 8px rgba(0,0,0,0.1);
         }
 
+        .education-item {
+            background: #f8f9ff;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+        }
+
+        .education-item h3 {
+            color: #764ba2;
+            margin-bottom: 4px;
+        }
+
+        .education-item .meta {
+            color: #666;
+        }
+
         .certificate-list {
             list-style: none;
         }
-        
+
         .certificate-list li {
             background: #f8f9ff;
             padding: 15px 20px;
@@ -210,17 +253,29 @@
             border-radius: 10px;
             border-left: 4px solid #667eea;
         }
-        
+
+        .certificate-list .issuer {
+            color: #666;
+        }
+
         @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
+            .header {
+                padding: 40px 20px;
+            }
+
             .header h1 {
                 font-size: 2em;
             }
-            
+
             .contact-info {
                 flex-direction: column;
                 gap: 10px;
             }
-            
+
             .content {
                 padding: 20px;
             }
@@ -229,118 +284,133 @@
 </head>
 <body>
     <div class="container">
-        <div class="header">
+        <header class="header">
             <h1>Khofifah Dharmasari</h1>
-            <p>Data Entry Specialist</p>
+            <p class="role">Data Entry Operator | Data Verification | Administrative Support</p>
+            <p class="location">South Jakarta, Indonesia</p>
             <div class="contact-info">
                 <a href="mailto:khofifahdharmasari7@gmail.com">📧 khofifahdharmasari7@gmail.com</a>
-                <a href="https://wa.me/+6281217459220?text=Halo%20Khofifah,%20I%20Would%20Talk%20With%20You.">📱 +6281217459220</a>
-                <a href="https://www.linkedin.com/in/khofifahdharmasari/">💼 linkedIn/</a>
+                <a href="https://wa.me/6281217459220?text=Hello%20Khofifah%2C%20I%20would%20like%20to%20discuss%20a%20data%20entry%20opportunity%20with%20you." target="_blank" rel="noopener noreferrer">📱 +62 812-1745-9220</a>
+                <a href="https://www.linkedin.com/in/khofifahdharmasari/" target="_blank" rel="noopener noreferrer">💼 LinkedIn</a>
             </div>
-        </div>
-        
-        <div class="content">
-            <div class="section">
+        </header>
+
+        <main class="content">
+            <section class="section">
                 <h2>About Me</h2>
                 <div class="profile-summary">
-                    <p>I am a reliable Data Entry Specialist with a strong focus on accuracy, consistency, and data quality. I have experience handling data input, data validation, and database updates using spreadsheets and online systems in a remote work environment.
-                        I am comfortable working with clear instructions, tight deadlines, and repetitive tasks that require high attention to detail. I value data confidentiality and professionalism, making me a dependable choice for long-term and short-term data entry projects.</p>
+                    <p>Detail-oriented Information Technology graduate with experience in data entry, data verification, recordkeeping, document management, and report preparation. Skilled in entering and validating records using Microsoft Excel and Google Sheets, organizing digital files, and checking information for completeness and consistency. Also experienced in manual system testing and quality checks, with a focus on accuracy, organization, and meeting deadlines.</p>
                 </div>
-            </div>
-            
-            <div class="section">
-                <h2>Statistik Kemampuan</h2>
+            </section>
+
+            <section class="section">
+                <h2>Work Highlights</h2>
                 <div class="stats">
                     <div class="stat-box">
-                        <div class="number">75</div>
-                        <div class="label">Typing Speed-Words Per Minute</div>
+                        <div class="number">200+</div>
+                        <div class="label">Records entered &amp; verified</div>
                     </div>
                     <div class="stat-box">
-                        <div class="number">99%</div>
-                        <div class="label">Accuracy Level</div>
+                        <div class="number">50+</div>
+                        <div class="label">Digital files &amp; documents organized</div>
                     </div>
                     <div class="stat-box">
-                        <div class="number">5000+</div>
-                        <div class="label">Daily Data Volume-entries per day</div>
+                        <div class="number">10+</div>
+                        <div class="label">Data summaries &amp; reports prepared</div>
                     </div>
                 </div>
-            </div>
-            
-            <div class="section">
-                <h2>Technical Skills</h2>
+            </section>
+
+            <section class="section">
+                <h2>Key Skills</h2>
                 <div class="skills-grid">
                     <div class="skill-card">
-                        <h3>Software & Tools</h3>
+                        <h3>Data Entry &amp; Processing</h3>
                         <ul>
-                            <li>Microsoft Excel (Advanced) — formulas, data analysis, reporting</li>
-                            <li>Google Sheets — collaborative data management</li>
-                            <li>Microsoft Word — document formatting & data documentation</li>
-                            <li>Google Docs — online documentation & team collaboration</li>
-                            <li>Database Management — structured data organization & updates</li>
+                            <li>Data Entry &amp; Data Processing</li>
+                            <li>Data Verification &amp; Validation</li>
+                            <li>Data Accuracy &amp; Quality Checks</li>
+                            <li>Report Preparation</li>
                         </ul>
                     </div>
-                    
+
                     <div class="skill-card">
-                        <h3>Specialized Skills</h3>
+                        <h3>Records &amp; Administration</h3>
                         <ul>
-                            <li>Touch Typing (10-Finger Typing)</li>
-                            <li>Data Cleaning</li>
-                            <li>Data Validation</li>
-                            <li>VLOOKUP & Formula Excel</li>
-                            <li>Pivot Tables</li>
+                            <li>Recordkeeping &amp; Digital Filing</li>
+                            <li>Document Management</li>
+                            <li>Administrative Support</li>
                         </ul>
                     </div>
-                    
+
                     <div class="skill-card">
-                        <h3>Soft Skills</h3>
+                        <h3>Tools</h3>
                         <ul>
-                            <li>Strong Attention to Detail</li>
-                            <li>Effective Time Management</li>
-                            <li>Self-Motivation</li>
-                            <li>Effective Communication</li>
-                            <li>Problem Solving</li>
+                            <li>Microsoft Excel</li>
+                            <li>Google Sheets</li>
+                            <li>Microsoft Word</li>
                         </ul>
                     </div>
                 </div>
-            </div>
-            
-            <div class="section">
-                <h2>Pengalaman Kerja</h2>
-                
+            </section>
+
+            <section class="section">
+                <h2>Work Experience</h2>
+
                 <div class="experience-item">
-                    <h3>Freelance Data Entry|Audit & Operations Support</h3>
-                    <div class="date">Sept 2025 – Nov 2025</div>
+                    <h3>Technical Writer &amp; QA/QC Engineer | IT Documentation Coordinator</h3>
+                    <div class="company">PT Maxxima Innovative Engineering, Jakarta, Indonesia</div>
+                    <div class="date">Feb 2026 – Present</div>
                     <ul>
-                        <li>Processed and validated 4,000–5,000+ data records per day with up to 99% accuracy to support audit and compliance activities</li>
-                        <li>Collected, entered, and verified financial and operational data using Microsoft Excel and Google Sheets</li>
-                        <li>Maintained structured digital filing systems with clear folder hierarchy and version control</li>
-                        <li>Updated progress tracking dashboards to support internal monitoring and reporting</li>
-                        <li>Coordinated email communication with internal teams while handling confidential data professionally</li>
+                        <li>Maintained and organized 50+ project documents and digital records for efficient retrieval.</li>
+                        <li>Reviewed project information and deliverables for completeness, consistency, and accuracy before submission.</li>
+                        <li>Documented test results, defects, and revisions while coordinating findings with 5+ team members.</li>
+                        <li>Prepared reports and supporting documents using Microsoft Word and Excel across 5+ project deliverables.</li>
                     </ul>
                 </div>
-                
+
                 <div class="experience-item">
-                    <h3>Data Entry Specialist (B2B Management) – Remote</h3>
-                    <div class="date">Sept 2025 – Dec 2025</div>
+                    <h3>Data Entry Specialist (Freelance)</h3>
+                    <div class="company">PT Global Certification</div>
+                    <div class="date">2025</div>
                     <ul>
-                        <li>Entered, updated, and verified large volumes of contact data with up to 99% accuracy in a remote work environment</li>
-                        <li>Managed 3,000–5,000+ structured data entries per day depending on task complexity</li>
-                        <li>Performed data validation, consistency checks, and error correction to maintain high data quality</li>
-                        <li>Organized and maintained datasets using Google Sheets and Microsoft Excel</li>
-                        <li>Completed tasks on time independently by following predefined data standards and workflows</li>
+                        <li>Entered and verified 200+ records using Microsoft Excel and Google Sheets to maintain data accuracy.</li>
+                        <li>Organized 50+ digital files and supporting documents to improve record retrieval.</li>
+                        <li>Prepared 10+ data summaries and reports for administrative and reporting activities.</li>
                     </ul>
                 </div>
-            </div>
-            
-            <div class="section">
-                <h2>projects</h2>
-                
+
+                <div class="experience-item">
+                    <h3>Data Entry &amp; Records Support (Project-Based, Freelance)</h3>
+                    <div class="company">Riset Prima Asia</div>
+                    <div class="date">2025</div>
+                    <ul>
+                        <li>Processed and validated 200+ data entries to maintain complete and consistent records.</li>
+                        <li>Organized 50+ digital files and administrative records using structured filing methods.</li>
+                        <li>Performed data checks and document organization to support administrative tasks.</li>
+                    </ul>
+                </div>
+
+                <div class="experience-item">
+                    <h3>Teaching Assistant – Software Engineering &amp; IT Service Management</h3>
+                    <div class="company">Telkom University, Indonesia</div>
+                    <div class="date">2024 – 2025</div>
+                    <ul>
+                        <li>Prepared and organized academic documents, learning materials, and schedules for two classes.</li>
+                        <li>Maintained classroom documentation and coordinated information between students and staff for 10+ sessions.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>Projects</h2>
+
                 <div class="sample-work">
                     <h3>Project Title: Document Transcription & Formatting (PDF/Image to Word)</h3>
                     <div class="sample-content">
-                    <img src="image/P1.png" alt="Customer Database Project Screenshot" class="sample-image">
+                    <img src="image/P1.png" alt="Document transcription and formatting project screenshot" class="sample-image">
                     <p class="sample-description">Converted scanned images and PDF files into fully editable Microsoft Word documents. Ensured accurate text transcription while preserving original formatting, layout, and footer information. Applied consistent font styling using Arial, size 11, according to client instructions.</p>
-                    <p><strong>Result:</strong></p> 
+                    <p><strong>Result:</strong></p>
                     <ul>
                         <li>
                             100% editable Word documents with accurate formatting
@@ -351,15 +421,16 @@
                         <li>
                             High accuracy data transcription suitable for professional use
                         </li>
-                    </ul> 
+                    </ul>
+                    </div>
                 </div>
-                
+
                 <div class="sample-work">
                     <h3>Project Title: Contact Data Entry & Spreadsheet Management</h3>
                     <div class="sample-content">
-                    <img src="image/P2.png" alt="Customer Database Project Screenshot" class="sample-image">
+                    <img src="image/P2.png" alt="Contact data entry spreadsheet project screenshot" class="sample-image">
                     <p class="sample-description">Entered structured contact information from a source document into a spreadsheet (Excel/CSV/XLSX format). Data included names, job titles, company details, addresses, phone numbers, emails, and websites. Ensured consistency, completeness, and proper column formatting.</p>
-                    <p><strong>Result:</strong></p> 
+                    <p><strong>Result:</strong></p>
                     <ul>
                         <li>
                             Clean and well-structured spreadsheet with standardized data fields
@@ -370,15 +441,16 @@
                         <li>
                             Reduced manual cleanup by delivering organized and validated data
                         </li>
-                    </ul>                
+                    </ul>
+                    </div>
                 </div>
-                
+
                 <div class="sample-work">
                     <h3>Project Title: Online Research & Business Data Collection (Restaurants – NYC)</h3>
                     <div class="sample-content">
-                    <img src="image/P3.png" alt="Customer Database Project Screenshot" class="sample-image">
+                    <img src="image/P3.png" alt="Restaurant business data collection project screenshot" class="sample-image">
                     <p class="sample-description">Researched and compiled a list of 20 restaurants suitable for business meetings in New York City using TripAdvisor. Collected key business details including website, address, phone number, email, and total number of reviews. Organized all information into an Excel or Google Spreadsheet.</p>
-                    <p><strong>Result:</strong></p> 
+                    <p><strong>Result:</strong></p>
                     <ul>
                         <li>
                             Completed dataset of 20 verified restaurants with complete business details</li>
@@ -386,38 +458,43 @@
                             Structured spreadsheet ready for outreach, comparison, or analysis</li>
                         <li>
                             Accurate and up-to-date information sourced from a trusted platform</li>
-                    </ul>                 
+                    </ul>
+                    </div>
                 </div>
-            </div>
-            
-            <div class="section">
-                <h2>Sertifikat & Pelatihan</h2>
+            </section>
+
+            <section class="section">
+                <h2>Education</h2>
+                <div class="education-item">
+                    <h3>Bachelor of Information Technology</h3>
+                    <div class="meta">Telkom University, Indonesia &nbsp;|&nbsp; August 2025 &nbsp;|&nbsp; GPA: 3.64/4.00</div>
+                </div>
+            </section>
+
+            <section class="section">
+                <h2>Certifications &amp; Additional Credentials</h2>
                 <ul class="certificate-list">
-                    <li>Microsoft Excel Expert Certification - Microsoft (2023)</li>
-                    <li>Data Entry Professional Course - Online Platform (2022)</li>
-                    <li>Typing Speed Certificate (75 WPM) - TypingTest.com (2023)</li>
-                    <li>Google Workspace Training - Google (2022)</li>
+                    <li>Google IT Support Certificate <span class="issuer">— Google</span></li>
+                    <li>Full-Stack Development <span class="issuer">— Independent Study Program, Gamelab Indonesia</span></li>
+                    <li>Soft Skills Certificate <span class="issuer">— Telkom University</span></li>
+                    <li>English Proficiency Test (EPrT) <span class="issuer">— Telkom University</span></li>
                 </ul>
-            </div>
-            
-            <div class="section">
-                <h2>Bahasa</h2>
+            </section>
+
+            <section class="section">
+                <h2>Languages</h2>
                 <div class="skills-grid">
                     <div class="skill-card">
                         <h3>Bahasa Indonesia</h3>
-                        <p>Native/Fluent</p>
+                        <p>Native</p>
                     </div>
                     <div class="skill-card">
                         <h3>English</h3>
                         <p>Professional Working Proficiency</p>
                     </div>
-                     <div class="skill-card">
-                        <h3>Malay</h3>
-                        <p>Professional Working Proficiency</p>
-                    </div>
                 </div>
-            </div>
-        </div>
+            </section>
+        </main>
     </div>
 </body>
 </html>
